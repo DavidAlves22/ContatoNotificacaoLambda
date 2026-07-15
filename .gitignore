@@ -1,0 +1,75 @@
+## .gitignore para projeto .NET / AWS Lambda (Visual Studio)
+
+# Resultados de build
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+
+# Pacotes de deploy da Lambda (zip gerado pelo dotnet lambda)
+*.zip
+
+# Cache/opções do Visual Studio
+.vs/
+
+# Arquivos específicos do usuário
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Arquivos de build/compilação
+*.dll
+*.exe
+*.pdb
+*.cache
+*.tmp
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+
+# Testes / cobertura
+[Tt]est[Rr]esult*/
+coverage*.json
+coverage*.xml
+coverage*.info
+*.coverage
+*.coveragexml
+TestResult.xml
+nunit-*.xml
+
+# Chaves e certificados (NUNCA versionar)
+*.pem
+*.pfx
+*.p12
+*.key
+*.snk
+
+# Configuração local / segredos
+.env
+*.env
+secrets.json
+
+# ReSharper / Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Arquivos de teste local / rascunho (contêm endpoints e dados reais)
+teste.http
+*.local.http
